@@ -1,0 +1,2 @@
+### Thoughts, scan through left to right, if we see a tree we then check the corresponding corners to see if its a square
+### do this line by line, only have to check trees to the right since that tree would already have been checked by what came before
